@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Mahakumbh Mela 2025 Dashboard",
+    "tools": "Power BI, DAX, Data Modeling",
+    "description": "Crowd analytics, visitor trends, and resource optimization dashboard."
+  },
+  {
+    "title": "Google Trends IT Analysis",
+    "tools": "Python, Power BI, API",
+    "description": "Technology demand forecasting using Google Trends API."
+  },
+  {
+    "title": "Spotify Data Dashboard",
+    "tools": "Python, PostgreSQL, Power BI",
+    "description": "Real-time ETL and performance tracking system."
+  }
+]
